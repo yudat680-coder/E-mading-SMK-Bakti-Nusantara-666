@@ -1,0 +1,104 @@
+@/* FORCE BLUE THEME - Override warna hijau template dengan biru */
+
+/* Override warna hijau #17b978 dengan biru */
+* {
+    --primary-color: #2563eb !important;
+}
+
+/* Ganti semua warna hijau dengan biru */
+[style*="#17b978"],
+[class*="bg-primary"],
+.bg-primary,
+.btn-primary,
+.badge-primary {
+    background-color: #2563eb !important;
+    border-color: #2563eb !important;
+}
+
+.text-primary,
+[style*="color: #17b978"] {
+    color: #2563eb !important;
+}
+
+/* Hover states */
+.hov-cl10:hover,
+.hov-bg10:hover,
+.main-menu > li > a:hover,
+.main-menu > li:hover > a,
+.sub-menu > li:hover > a {
+    color: #2563eb !important;
+    background-color: #2563eb !important;
+}
+
+/* Links */
+a:hover,
+.hov-link1:hover,
+left-topbar-item:hover,
+.right-topbar a:hover {
+    color: #2563eb !important;
+}
+
+/* Buttons */
+.hov-btn1:hover,
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: #1e40af !important;
+    border-color: #1e40af !important;
+}
+
+/* Navigation pills */
+.nav-pills .nav-link.active,
+.show > .nav-pills .nav-link {
+    background-color: #2563eb !important;
+}
+
+/* Tab hover */
+.tab01 .nav-link:hover {
+    color: #2563eb !important;
+}
+
+/* Breadcrumb */
+a.breadcrumb-item:hover {
+    color: #2563eb !important;
+}
+
+/* Pagination */
+.pagi-item.pagi-active {
+    background-color: #2563eb !important;
+    border-color: #2563eb !important;
+}
+
+/* Back to top button */
+.btn-back-to-top {
+    background-color: #2563eb !important;
+}
+
+/* Main menu mobile */
+.main-menu-m,
+.main-menu-m > li {
+    background-color: #2563eb !important;
+}
+
+.sub-menu-m a {
+    color: #2563eb !important;
+}
+
+/* Force override untuk semua elemen dengan warna hijau */
+.bg10,
+[class*="bg10"],
+[style*="background-color: #17b978"],
+[style*="background: #17b978"] {
+    background-color: #2563eb !important;
+}
+
+.cl10,
+[class*="cl10"],
+[style*="color: #17b978"] {
+    color: #2563eb !important;
+}
+
+/* Border colors */
+.bocl10 {
+    border-color: #2563eb !important;
+}

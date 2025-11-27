@@ -1,0 +1,78 @@
+/* Comment Actions Styles */
+.comment-actions {
+    margin-top: 10px;
+}
+
+.comment-actions button {
+    background: none;
+    border: none;
+    color: #007bff;
+    cursor: pointer;
+    font-size: 12px;
+    margin-right: 10px;
+    padding: 2px 5px;
+    transition: all 0.2s;
+}
+
+.comment-actions button:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+.comment-actions .delete-comment-btn {
+    color: #dc3545;
+}
+
+.comment-actions .delete-comment-btn:hover {
+    color: #c82333;
+}
+
+.edit-form {
+    margin-top: 10px;
+    display: none;
+}
+
+.edit-form textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    min-height: 60px;
+    font-size: 13px;
+    font-family: inherit;
+    resize: vertical;
+}
+
+.edit-form button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-right: 5px;
+    margin-top: 5px;
+    font-size: 12px;
+    transition: background-color 0.2s;
+}
+
+.edit-form button:hover {
+    background: #0056b3;
+}
+
+.edit-form .cancel-btn {
+    background: #6c757d;
+}
+
+.edit-form .cancel-btn:hover {
+    background: #545b62;
+}
+
+/* Animation for comment removal */
+.comment-item {
+    transition: opacity 0.3s ease;
+}
+
+.comment-item.removing {
+    opacity: 0;
+}

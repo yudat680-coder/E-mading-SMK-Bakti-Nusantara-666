@@ -1,0 +1,53 @@
+/* Override default hover and active colors */
+.pc-sidebar .pc-navbar > .pc-item > .pc-link:hover,
+.pc-sidebar .pc-navbar > .pc-item > .pc-link:focus,
+.pc-sidebar .pc-navbar .pc-item .pc-link:hover,
+.pc-sidebar .pc-navbar .pc-item .pc-link:focus {
+    background-color: #e3f2fd !important;
+    color: #2196f3 !important;
+}
+
+.pc-sidebar .pc-navbar > .pc-item > .pc-link:hover .pc-micon,
+.pc-sidebar .pc-navbar > .pc-item > .pc-link:hover .pc-micon i,
+.pc-sidebar .pc-navbar .pc-item .pc-link:hover .pc-micon,
+.pc-sidebar .pc-navbar .pc-item .pc-link:hover .pc-micon i {
+    color: #2196f3 !important;
+}
+
+.pc-sidebar .pc-navbar > .pc-item > .pc-link:hover .pc-mtext,
+.pc-sidebar .pc-navbar .pc-item .pc-link:hover .pc-mtext {
+    color: #2196f3 !important;
+}
+
+/* Active state */
+.pc-sidebar .pc-navbar > .pc-item.active > .pc-link,
+.pc-sidebar .pc-navbar .pc-item.active > .pc-link,
+.pc-sidebar .pc-navbar .pc-item.active .pc-link {
+    background-color: #e3f2fd !important;
+    color: #2196f3 !important;
+}
+
+.pc-sidebar .pc-navbar > .pc-item.active > .pc-link .pc-micon,
+.pc-sidebar .pc-navbar > .pc-item.active > .pc-link .pc-micon i,
+.pc-sidebar .pc-navbar .pc-item.active > .pc-link .pc-micon,
+.pc-sidebar .pc-navbar .pc-item.active > .pc-link .pc-micon i,
+.pc-sidebar .pc-navbar .pc-item.active .pc-link .pc-micon,
+.pc-sidebar .pc-navbar .pc-item.active .pc-link .pc-micon i {
+    color: #2196f3 !important;
+}
+
+.pc-sidebar .pc-navbar > .pc-item.active > .pc-link .pc-mtext,
+.pc-sidebar .pc-navbar .pc-item.active > .pc-link .pc-mtext,
+.pc-sidebar .pc-navbar .pc-item.active .pc-link .pc-mtext {
+    color: #2196f3 !important;
+}
+
+/* Remove default purple/primary pseudo-elements */
+.pc-sidebar .pc-navbar .pc-item .pc-link::before,
+.pc-sidebar .pc-navbar .pc-item .pc-link:hover::before,
+.pc-sidebar .pc-navbar .pc-item.active .pc-link::before,
+.pc-sidebar .pc-navbar .pc-item.active > .pc-link::before {
+    display: none !important;
+    content: none !important;
+    background: transparent !important;
+}

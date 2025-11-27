@@ -1,0 +1,115 @@
+/* Like and Comment Styles */
+.btn-like {
+    background: none;
+    border: 2px solid #e0e0e0;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: #666;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-like:hover {
+    border-color: #ff6b6b;
+    color: #ff6b6b;
+}
+
+.btn-like.liked {
+    background: #ff6b6b;
+    border-color: #ff6b6b;
+    color: white;
+}
+
+.btn-like i {
+    font-size: 16px;
+}
+
+/* Comment Styles */
+.comment-item {
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.comment-avatar {
+    margin-right: 15px;
+}
+
+.avatar-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #007bff;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.comment-content {
+    flex: 1;
+}
+
+.comment-content h6 {
+    margin: 0 0 5px 0;
+    font-weight: 600;
+}
+
+.comment-content p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Form Styles */
+#commentForm textarea {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    font-size: 14px;
+    resize: vertical;
+    min-height: 100px;
+}
+
+#commentForm textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+#commentForm button {
+    background: #007bff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#commentForm button:hover {
+    background: #0056b3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .comment-avatar {
+        margin-right: 10px;
+    }
+    
+    .avatar-circle {
+        width: 35px;
+        height: 35px;
+        font-size: 14px;
+    }
+    
+    .btn-like {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+}

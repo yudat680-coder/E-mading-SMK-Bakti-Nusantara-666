@@ -1,0 +1,95 @@
+/* Berry Light Blue Theme Override */
+:root {
+    --bs-primary: #87CEEB;
+    --bs-primary-rgb: 135, 206, 235;
+    --bs-secondary: #B0E0E6;
+    --bs-secondary-rgb: 176, 224, 230;
+    --bs-light-primary: rgba(135, 206, 235, 0.1);
+    --bs-light-secondary: rgba(176, 224, 230, 0.1);
+}
+
+/* Sidebar Background */
+.pc-sidebar {
+    background: linear-gradient(135deg, #87CEEB 0%, #B0E0E6 100%) !important;
+}
+
+/* Sidebar Items */
+.pc-sidebar .pc-navbar .pc-item .pc-link {
+    color: #ffffff !important;
+}
+
+.pc-sidebar .pc-navbar .pc-item .pc-link:hover {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
+}
+
+.pc-sidebar .pc-navbar .pc-item.pc-caption label {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Header */
+.pc-header {
+    background: #87CEEB !important;
+    border-bottom: 1px solid rgba(135, 206, 235, 0.2) !important;
+}
+
+/* Cards */
+.card {
+    border: 1px solid rgba(135, 206, 235, 0.2) !important;
+}
+
+.dashnum-card .round.bg-primary {
+    background-color: #87CEEB !important;
+}
+
+.dashnum-card .round.bg-secondary {
+    background-color: #B0E0E6 !important;
+}
+
+.avtar.bg-light-primary {
+    background-color: rgba(135, 206, 235, 0.1) !important;
+}
+
+.avtar.bg-light-secondary {
+    background-color: rgba(176, 224, 230, 0.1) !important;
+}
+
+.text-primary {
+    color: #87CEEB !important;
+}
+
+.text-secondary {
+    color: #B0E0E6 !important;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #87CEEB !important;
+    border-color: #87CEEB !important;
+}
+
+.btn-primary:hover {
+    background-color: #6BB6FF !important;
+    border-color: #6BB6FF !important;
+}
+
+.btn-secondary {
+    background-color: #B0E0E6 !important;
+    border-color: #B0E0E6 !important;
+}
+
+/* Links */
+a {
+    color: #87CEEB !important;
+}
+
+a:hover {
+    color: #6BB6FF !important;
+}
+
+/* Brand Logo Area */
+.b-brand {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-radius: 10px !important;
+    margin: 10px !important;
+}

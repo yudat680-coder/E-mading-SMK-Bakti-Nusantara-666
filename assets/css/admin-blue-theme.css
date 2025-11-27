@@ -1,0 +1,76 @@
+/* Admin Blue Theme - Force Blue Colors Override Purple */
+
+/* Sidebar Navigation - Override semua warna ungu */
+.pcoded-navbar {
+    background: linear-gradient(180deg, #1e40af 0%, #2563eb 100%) !important;
+}
+
+.pcoded-navbar .navbar-content {
+    background: transparent !important;
+}
+
+/* Menu Links - Force Blue */
+.pcoded-navbar .pcoded-inner-navbar .nav-item .nav-link {
+    color: rgba(255, 255, 255, 0.8) !important;
+    transition: all 0.3s ease !important;
+    border-radius: 6px !important;
+    margin: 2px 8px !important;
+}
+
+.pcoded-navbar .pcoded-inner-navbar .nav-item .nav-link:hover {
+    background: #2563eb !important;
+    color: #ffffff !important;
+    border-radius: 6px !important;
+    margin: 2px 8px !important;
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.3) !important;
+}
+
+.pcoded-navbar .pcoded-inner-navbar .nav-item .nav-link.active {
+    background: #1d4ed8 !important;
+    color: #ffffff !important;
+    border-radius: 6px !important;
+    margin: 2px 8px !important;
+    box-shadow: 0 3px 10px rgba(29, 78, 216, 0.5) !important;
+    border-left: 3px solid #60a5fa !important;
+}
+
+/* Icons - Force White on Hover/Active */
+.pcoded-navbar .pcoded-inner-navbar .nav-item .nav-link .pcoded-micon i {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.pcoded-navbar .pcoded-inner-navbar .nav-item .nav-link:hover .pcoded-micon i,
+.pcoded-navbar .pcoded-inner-navbar .nav-item .nav-link.active .pcoded-micon i {
+    color: #ffffff !important;
+}
+
+/* Header */
+.pcoded-header {
+    background: #2563eb !important;
+    border-bottom: 1px solid #1e40af !important;
+}
+
+.pcoded-header .b-brand {
+    background: #1e40af !important;
+}
+
+/* Override semua warna ungu dengan biru */
+.bg-primary, .btn-primary {
+    background: #2563eb !important;
+    border-color: #2563eb !important;
+}
+
+.btn-primary:hover {
+    background: #1e40af !important;
+    border-color: #1e40af !important;
+}
+
+.text-primary {
+    color: #2563eb !important;
+}
+
+/* Force override untuk semua elemen yang mungkin masih ungu */
+[class*="purple"], [class*="violet"], [style*="purple"], [style*="violet"] {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+}

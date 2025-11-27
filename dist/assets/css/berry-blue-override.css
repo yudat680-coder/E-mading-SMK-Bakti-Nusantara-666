@@ -1,0 +1,33 @@
+/* Berry Template Blue Menu Override */
+
+/* Sidebar menu hover dan active */
+.pc-sidebar .pc-navbar .pc-item .pc-link:hover {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+    border-radius: 6px !important;
+}
+
+.pc-sidebar .pc-navbar .pc-item .pc-link.active {
+    background-color: #1d4ed8 !important;
+    color: #ffffff !important;
+    border-radius: 6px !important;
+    box-shadow: 0 2px 8px rgba(29, 78, 216, 0.3) !important;
+}
+
+/* Icon color pada hover dan active */
+.pc-sidebar .pc-navbar .pc-item .pc-link:hover .pc-micon i,
+.pc-sidebar .pc-navbar .pc-item .pc-link.active .pc-micon i {
+    color: #ffffff !important;
+}
+
+/* Submenu hover */
+.pc-sidebar .pc-submenu .pc-item .pc-link:hover {
+    background-color: #3b82f6 !important;
+    color: #ffffff !important;
+    border-radius: 4px !important;
+}
+
+/* Transition smooth */
+.pc-sidebar .pc-navbar .pc-item .pc-link {
+    transition: all 0.3s ease !important;
+}

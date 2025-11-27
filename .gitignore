@@ -1,0 +1,35 @@
+# Database files
+*.sql
+
+# Backup files
+BACKUP_UNUSED_FILES_*/
+*.bak
+*.backup
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Config files with sensitive data
+config/database.php
+
+# Large media files (optional - you can remove this if you want to include them)
+uploads/*.jpg
+uploads/*.jpeg
+uploads/*.png
+uploads/*.gif
+
+# Documentation files (optional)
+*.txt
+*.md
